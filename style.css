@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Sans-Serif, Arial;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    color: #fff;
+    background: linear-gradient(200deg, #000588, #0008db);
+    overflow: hidden;
+}
+.container {
+    padding-right: 14px;
+    margin: 220px auto;
+    width: 90%;
+    max-width: 700px;
+    height: 120px;
+    border-radius: 10px;
+    position: relative;
+}
+.container::before {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background-color: #d40a0a;
+    z-index: -1;
+    border-radius: 10px;
+    left: -50px;
+    top: -50px;
+    position: absolute;
+    box-shadow: 0 0 3px 3px rgba(255, 0, 0, 0.5);
+}
+.container::after {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background-color: #eff21d;
+    border-radius: 50%;
+    right: -50px;
+    bottom: -50px;
+    z-index: -1;
+    position: absolute;
+    box-shadow: 0 0 3px 3px rgba(217, 218, 0, 0.5);
+}
+.clock {
+    width: 100%;
+    height: 100%;
+    background: rgba(235, 0, 255, 0.11);
+    box-shadow: 1px 1px 3px 2px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.clock span {
+    font-size: 70px;
+    font-weight: 550;
+    position: relative;
+}
+#hrs:after {
+    content: "hours";
+    font-size: 12px;
+    position: absolute;
+    bottom: -5px;
+    left: 30%;
+    font-weight: 400;
+}
+#mins:after {
+    content: "minutes";
+    font-size: 12px;
+    position: absolute;
+    bottom: -5px;
+    left: 25%;
+    font-weight: 400;
+}
+#secs:after {
+    content: "seconds";
+    font-size: 12px;
+    position: absolute;
+    bottom: -5px;
+    left: 25%;
+    font-weight: 400;
+}
